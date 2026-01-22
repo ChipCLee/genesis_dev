@@ -1,0 +1,7 @@
+[project]
+name = "genesis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["torch", "torchvision", "genesis-world==0.3.10","numpy==2.2.6", "numba==0.62.1"]
